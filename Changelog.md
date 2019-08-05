@@ -2,7 +2,7 @@
 
 
 
-## Version 1.1
+## Version GP-SS_2019
 
 - Zugriff via prox.archi-lab.io konfigurieren (Issue #1)
 
